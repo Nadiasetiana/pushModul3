@@ -14,6 +14,7 @@ public class Main {
         SistemBookingFutsal.initData();
 
         while (true) {
+            System.out.println("Perubahan");
             System.out.println("\n=== SISTEM BOOKING FUTSAL ===");
             System.out.println("1. Lihat Lapangan");
             System.out.println("2. Booking Lapangan");
